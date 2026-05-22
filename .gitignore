@@ -1,11 +1,6 @@
-# Python bytecode
-__pycache__/
-*.pyc
-
-# PyInstaller build and distribution directories
+.venv/
 build/
 dist/
+__pycache__/
 *.spec
-
-# Local SQLite database
 *.db
