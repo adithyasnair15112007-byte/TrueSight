@@ -1,0 +1,11 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# PyInstaller build and distribution directories
+build/
+dist/
+*.spec
+
+# Local SQLite database
+*.db
